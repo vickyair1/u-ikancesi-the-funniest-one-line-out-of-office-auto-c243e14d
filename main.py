@@ -1,6 +1,15 @@
 """Entry for The Funniest One-Line Out-of-Office Auto-Reply on make.fun.
 
-Writes the single auto-reply line to /output/entry.txt.
+The bounty asks for exactly one line of text: a funny out-of-office
+auto-reply. This script writes that single line, and nothing else, to
+/output/entry.txt — no trailing newline, so the file content is the
+entry itself, byte for byte.
+
+The joke: the classic "no access to email" claim, admitted as a
+rehearsed lie the sender will defend under oath. It lands because the
+confession is brazen, specific, and overcommitted — the mirror
+rehearsal and the oath escalate a mundane excuse into deadpan absurdity
+while staying workplace-safe and instantly understandable.
 """
 
 import os
